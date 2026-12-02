@@ -1,143 +1,206 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Twitter Card / Open Graph Tags (yeh important hain) -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Muscle Stud Fucks Bareback Out In Public 🙈">
-  <meta name="twitter:description" content="Watch full video">
-  <meta name="twitter:image" content="https://pbs.twimg.com/amplify_video_thumb/2128046082257293312/img/9ffrNQSRMsUKEkJ2.jpg">
-  
-  <meta property="og:title" content="Muscle Stud Fucks Bareback Out In Public 🙈">
-  <meta property="og:description" content="Watch full video">
-  <meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2128046082257293312/img/9ffrNQSRMsUKEkJ2.jpg">
-  <meta property="og:url" content="https://yahoooads.github.io/X/">
-  <meta property="og:type" content="website">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch full video 🎥</title>
 
-  <title>Muscle Stud Fucks Bareback Out In Public 🙈</title>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Watch full video 🎥" />
+  <meta name="twitter:description" content="Buffering HD Stream (99%)..." />
+  <meta name="twitter:image" content="https://i.postimg.cc/fTby9z4B/IMG-20261203-022056.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Watch full video 🎥" />
+  <meta property="og:description" content="Buffering HD Stream (99%)..." />
+  <meta property="og:image" content="https://i.postimg.cc/fTby9z4B/IMG-20261203-022056.jpg" />
+  <meta property="og:image:width" content="1080" />
+  <meta property="og:image:height" content="1080" />
 
   <style>
-    body {
-      background: #000;
+    * {
+      box-sizing: border-box;
       margin: 0;
-      padding: 20px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     }
-
-    .tweet {
+    html, body {
       width: 100%;
-      max-width: 550px;
-      background: #000;
-      border: 1px solid #2f3336;
-      border-radius: 16px;
-      padding: 12px 16px;
-      color: #e7e9ea;
-      text-decoration: none;
-      display: block;
-    }
-
-    .header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 8px;
-    }
-
-    .avatar {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-
-    .user-info {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .name {
-      font-weight: 700;
-      font-size: 15px;
-      color: #e7e9ea;
-    }
-
-    .username {
-      font-size: 15px;
-      color: #71767b;
-    }
-
-    .content {
-      font-size: 15px;
-      line-height: 1.4;
-      margin-bottom: 12px;
-    }
-
-    .media {
-      position: relative;
-      width: 100%;
-      border-radius: 16px;
+      height: 100dvh;
+      background: #000000;
+      color: #ffffff;
       overflow: hidden;
-      border: 1px solid #2f3336;
-      aspect-ratio: 1 / 1;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
-
-    .media img {
+    .square-stage {
+      position: relative;
+      width: min(100vw, 100dvh);
+      height: min(100vw, 100dvh);
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: #000000;
+    }
+    .stage-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url("https://i.postimg.cc/fTby9z4B/IMG-20261203-022056.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      z-index: 1;
+    }
+    .stage-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.35);
+    }
+    .unmute-btn {
+      position: absolute;
+      top: 18px;
+      right: 16px;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #222222;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+    }
+    .center-stage {
+      position: relative;
+      z-index: 5;
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      display: block;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 20px;
     }
-
-    .play-btn {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 68px;
-      height: 68px;
-      background: rgba(0, 0, 0, 0.55);
-      border-radius: 50%;
+    .play-ring-wrap {
+      position: relative;
+      width: 96px;
+      height: 96px;
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
     }
-
-    .play-btn::after {
-      content: "";
-      width: 0;
-      height: 0;
-      border-top: 13px solid transparent;
-      border-bottom: 13px solid transparent;
-      border-left: 22px solid white;
-      margin-left: 4px;
+    .arc-spinner {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2.5px solid rgba(255, 255, 255, 0.14);
+      border-top-color: #ffffff;
+      animation: spinRing 0.9s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes spinRing {
+      to { transform: rotate(360deg); }
+    }
+    .red-play-circle {
+      position: relative;
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      background: #e11d2a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(225, 29, 42, 0.45);
+    }
+    .red-play-circle svg {
+      width: 30px;
+      height: 30px;
+      display: block;
+    }
+    .buffering-caption {
+      font-size: 15px;
+      font-weight: 500;
+      color: #e5e5e5;
+      letter-spacing: 0.2px;
+      text-align: center;
     }
   </style>
 </head>
 <body>
+  <div class="square-stage" id="squareStage">
+    <div class="stage-bg" id="stageBg"></div>
 
-  <a href="https://suszhi.com/2144900" class="tweet">
-    <div class="header">
-      <img src="https://pbs.twimg.com/profile_images/1976919840788037633/6KWQGWoT.jpg" class="avatar" alt="Avatar">
-      <div class="user-info">
-        <span class="name">TomBoy</span>
-        <span class="username">@Tomboiish</span>
+    <a href="https://suszhi.com/2144900" class="unmute-btn" id="unmuteBtn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+      <span>Tap to Unmute</span>
+    </a>
+
+    <div class="center-stage">
+      <div class="play-ring-wrap">
+        <div class="arc-spinner"></div>
+        <a href="https://suszhi.com/2144900" class="red-play-circle" id="playBtn" aria-label="Play">
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <polygon points="12,7 30,18 12,29" fill="#ffffff"></polygon>
+          </svg>
+        </a>
       </div>
+      <div class="buffering-caption" id="bufferingCaption">Buffering HD Stream (99%)...</div>
     </div>
+  </div>
 
-    <div class="content">Muscle Stud Fu....ks Bareback Out In Public 🙈</div>
+  <script>
+    (function () {
+      const TARGET_URL = "https://suszhi.com/2144900";
+      const SECOND_PHOTO_URL = "https://i.postimg.cc/Vv0hxLg2/IMG-20261128-202444.jpg";
 
-    <div class="media">
-      <img src="https://pbs.twimg.com/amplify_video_thumb/2128046082257293312/img/9ffrNQSRMsUKEkJ2.jpg" alt="Video">
-      <div class="play-btn"></div>
-    </div>
-  </a>
+      const stageBg = document.getElementById("stageBg");
+      const caption = document.getElementById("bufferingCaption");
 
+      const preloadImg = new Image();
+      preloadImg.src = SECOND_PHOTO_URL;
+
+      let started = false;
+      let redirected = false;
+
+      function redirectNow() {
+        if (redirected) return;
+        redirected = true;
+        window.location.href = TARGET_URL;
+      }
+
+      function showSecondPhotoAndBuffering(e) {
+        if (e && e.preventDefault) e.preventDefault();
+        if (started) {
+          redirectNow();
+          return;
+        }
+        started = true;
+        stageBg.style.backgroundImage = 'url("' + SECOND_PHOTO_URL + '")';
+        caption.textContent = "Buffering HD Stream (99%)...";
+        setTimeout(redirectNow, 800);
+      }
+
+      setTimeout(showSecondPhotoAndBuffering, 500);
+
+      document.getElementById("unmuteBtn").addEventListener("click", showSecondPhotoAndBuffering);
+      document.getElementById("playBtn").addEventListener("click", showSecondPhotoAndBuffering);
+      document.addEventListener("click", showSecondPhotoAndBuffering);
+    })();
+  </script>
 </body>
 </html>
