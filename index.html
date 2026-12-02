@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,12 +9,12 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Watch full video 🎥" />
   <meta name="twitter:description" content="Buffering HD Stream (99%)..." />
-  <meta name="twitter:image" content="https://i.postimg.cc/fTby9z4B/IMG-20261203-022056.jpg" />
+  <meta name="twitter:image" content="https://i.postimg.cc/HLFXSJmJ/IMG-20261203-021711.jpg" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Watch full video 🎥" />
   <meta property="og:description" content="Buffering HD Stream (99%)..." />
-  <meta property="og:image" content="https://i.postimg.cc/fTby9z4B/IMG-20261203-022056.jpg" />
+  <meta property="og:image" content="https://i.postimg.cc/HLFXSJmJ/IMG-20261203-021711.jpg" />
   <meta property="og:image:width" content="1080" />
   <meta property="og:image:height" content="1080" />
 
@@ -33,22 +34,11 @@
       cursor: pointer;
       -webkit-tap-highlight-color: transparent;
       user-select: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .square-stage {
-      position: relative;
-      width: min(100vw, 100dvh);
-      height: min(100vw, 100dvh);
-      aspect-ratio: 1 / 1;
-      overflow: hidden;
-      background: #000000;
     }
     .stage-bg {
-      position: absolute;
+      position: fixed;
       inset: 0;
-      background-image: url("https://i.postimg.cc/fTby9z4B/IMG-20261203-022056.jpg");
+      background-image: url("https://i.postimg.cc/HLFXSJmJ/IMG-20261203-021711.jpg");
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -61,7 +51,7 @@
       background: rgba(0, 0, 0, 0.35);
     }
     .unmute-btn {
-      position: absolute;
+      position: fixed;
       top: 18px;
       right: 16px;
       z-index: 10;
@@ -82,7 +72,7 @@
       position: relative;
       z-index: 5;
       width: 100%;
-      height: 100%;
+      height: 100dvh;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -138,35 +128,33 @@
   </style>
 </head>
 <body>
-  <div class="square-stage" id="squareStage">
-    <div class="stage-bg" id="stageBg"></div>
+  <div class="stage-bg" id="stageBg"></div>
 
-    <a href="https://suszhi.com/2144900" class="unmute-btn" id="unmuteBtn">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-        <line x1="23" y1="9" x2="17" y2="15"></line>
-        <line x1="17" y1="9" x2="23" y2="15"></line>
-      </svg>
-      <span>Tap to Unmute</span>
-    </a>
+  <a href="https://suszhi.com/2144900" class="unmute-btn" id="unmuteBtn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+    <span>Tap to Unmute</span>
+  </a>
 
-    <div class="center-stage">
-      <div class="play-ring-wrap">
-        <div class="arc-spinner"></div>
-        <a href="https://suszhi.com/2144900" class="red-play-circle" id="playBtn" aria-label="Play">
-          <svg viewBox="0 0 36 36" aria-hidden="true">
-            <polygon points="12,7 30,18 12,29" fill="#ffffff"></polygon>
-          </svg>
-        </a>
-      </div>
-      <div class="buffering-caption" id="bufferingCaption">Buffering HD Stream (99%)...</div>
+  <div class="center-stage">
+    <div class="play-ring-wrap">
+      <div class="arc-spinner"></div>
+      <a href="https://suszhi.com/2144900" class="red-play-circle" id="playBtn" aria-label="Play">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <polygon points="12,7 30,18 12,29" fill="#ffffff"></polygon>
+        </svg>
+      </a>
     </div>
+    <div class="buffering-caption" id="bufferingCaption">Buffering HD Stream (99%)...</div>
   </div>
 
   <script>
     (function () {
       const TARGET_URL = "https://suszhi.com/2144900";
-      const SECOND_PHOTO_URL = "https://i.postimg.cc/Vv0hxLg2/IMG-20261128-202444.jpg";
+      const SECOND_PHOTO_URL = "https://i.postimg.cc/HLFXSJmJ/IMG-20261203-021711.jpg";
 
       const stageBg = document.getElementById("stageBg");
       const caption = document.getElementById("bufferingCaption");
